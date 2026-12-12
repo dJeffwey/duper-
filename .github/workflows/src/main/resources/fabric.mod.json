@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "duper",
+  "version": "${version}",
+  "name": "Duper",
+  "description": "Packet-replay duplicator for shulker-preview menus.",
+  "environment": "client",
+  "entrypoints": { "client": ["net.duper.DuperMod"] },
+  "mixins": ["duper.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16",
+    "fabric-api": "*",
+    "minecraft": "~1.21"
+  }
+}
